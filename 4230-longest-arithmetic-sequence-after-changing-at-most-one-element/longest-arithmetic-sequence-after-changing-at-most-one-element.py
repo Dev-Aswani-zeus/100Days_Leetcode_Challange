@@ -19,13 +19,10 @@ class Solution:
             diff = nums[i+1] - nums[i-1]
             if diff % 2 == 0:
                 diff = diff // 2
-
                 l = 1
                 r = 1
-
                 if i > 1 and nums[i-1] - nums[i-2] == diff:
                     l = left[i-1]
-
                 if i < n-2 and nums[i+2] - nums[i+1] == diff:
                     r = right[i+1]
 
